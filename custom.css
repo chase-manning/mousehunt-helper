@@ -23,7 +23,7 @@
 }
 
 .mousehuntHeaderView {
-  background: none;
+  background: none !important;
 }
 
 .mousehuntHeaderView-gameBanner {
